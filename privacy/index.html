@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QRPack — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 28px; margin-bottom: 4px; } h2 { font-size: 20px; margin-top: 32px; } h3 { font-size: 16px; margin-top: 20px; }
+  .muted { opacity: .65; } table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { text-align: left; vertical-align: top; padding: 6px 8px; border-bottom: 1px solid rgba(128,128,128,.3); }
+  hr { margin: 48px 0; border: 0; border-top: 1px solid rgba(128,128,128,.3); }
+</style>
+</head>
+<body>
+
+<h1>QRPack — Privacy Policy</h1>
+<p class="muted">Last updated: 22 December 2026 · <a href="#es">Versión en español</a></p>
+
+<h2>In short</h2>
+<ul>
+  <li>QRPack has <strong>no account, no analytics, no advertising and no tracking</strong>. The developer runs no server and receives none of your data.</li>
+  <li>Everything you enter (callsign, settings, logbook, messages, maps) is <strong>stored only on your device</strong>. Your radio password is kept in the iOS Keychain.</li>
+  <li>When <strong>you</strong> turn on an amateur-radio network feature, the app sends what that feature needs to that service — for example your callsign and position to APRS-IS. Amateur radio is public by nature: what you transmit or post can be seen by anyone.</li>
+</ul>
+
+<h2>What stays on your device</h2>
+<p>Your callsign and station details, app settings, radio connection details, contacts you log, messages, map drawings, downloaded offline maps and satellite data. Deleting the app deletes all of it. Diagnostic audio recordings you choose to save appear in the Files app and are never sent anywhere.</p>
+
+<h2>Location</h2>
+<p>QRPack uses your phone's location to compute satellite passes, show you on the map and, when the radio has no GPS fix, as your position for APRS beacons and TAK. If you turn on background beaconing for mobile operation, location keeps updating with the screen locked and iOS shows the blue location indicator. Your location only leaves the phone when you send it yourself: over the air through your radio, to APRS-IS, to a TAK server you configure, or to a Meshtastic node.</p>
+
+<h2>Bluetooth and local network</h2>
+<p>Bluetooth is used to talk to a KISS TNC or a Meshtastic node that you pair. The local network is used to control your transceiver over Wi-Fi and to exchange positions and chat with TAK devices on the same network. These connections go directly between your devices.</p>
+
+<h2>Services the app talks to</h2>
+<p>These are third-party amateur-radio and public data services. Each has its own privacy policy. QRPack only contacts them when you use the related feature.</p>
+<table>
+  <tr><th>Service</th><th>What for</th><th>What is sent</th></tr>
+  <tr><td>APRS-IS (aprs2.net)</td><td>APRS map, messages and beacons over the internet</td><td>Your callsign, and, if you send them, your position and messages. In receive-only mode your callsign is sent without a passcode, so the server lets you listen but not transmit.</td></tr>
+  <tr><td>POTA (api.pota.app)</td><td>Activator spots, parks, posting your own spot</td><td>Spot lists are read anonymously. When you post a spot: your callsign, frequency, mode, park and comment.</td></tr>
+  <tr><td>Reverse Beacon Network, DX Cluster</td><td>Live spots</td><td>Your callsign to log in.</td></tr>
+  <tr><td>PSK Reporter (MQTT)</td><td>Who is hearing you</td><td>Your callsign, to subscribe to reports about it.</td></tr>
+  <tr><td>TAK server</td><td>Team map and chat</td><td>Your callsign, position and chat — only to a server you configure.</td></tr>
+  <tr><td>EchoLink, APRSOTA, CelesTrak, SatNOGS, Country Files</td><td>Node lists, summits, satellite orbits and frequencies, prefix data</td><td>Nothing personal (anonymous downloads).</td></tr>
+  <tr><td>Protomaps, AWS terrain tiles</td><td>Offline maps and terrain profiles you download</td><td>Nothing personal (the map area you ask for).</td></tr>
+  <tr><td>QRZ.com</td><td>Opens a station's page in your browser when you tap it</td><td>The callsign you look up.</td></tr>
+</table>
+
+<h2>Children</h2>
+<p>QRPack is a tool for licensed radio amateurs and is not directed at children.</p>
+
+<h2>Changes and contact</h2>
+<p>If this policy changes, the new version will be published on this page with a new date. Questions: <a href="mailto:qrppablo@gmail.com">qrppablo@gmail.com</a>.</p>
+
+<hr>
+
+<h1 id="es">QRPack — Política de privacidad</h1>
+<p class="muted">Última actualización: 22 de diciembre de 2026</p>
+
+<h2>En resumen</h2>
+<ul>
+  <li>QRPack <strong>no tiene cuentas, ni analíticas, ni publicidad, ni rastreo</strong>. El desarrollador no tiene ningún servidor y no recibe ningún dato tuyo.</li>
+  <li>Todo lo que introduces (indicativo, ajustes, log, mensajes, mapas) <strong>se guarda solo en tu dispositivo</strong>. La contraseña de la radio va en el llavero de iOS.</li>
+  <li>Cuando <strong>tú</strong> activas una función de una red de radioaficionados, la app envía a ese servicio lo que esa función necesita; por ejemplo, tu indicativo y tu posición a APRS-IS. La radioafición es pública por naturaleza: lo que transmites o publicas lo puede ver cualquiera.</li>
+</ul>
+
+<h2>Lo que se queda en tu dispositivo</h2>
+<p>Tu indicativo y datos de estación, los ajustes, los datos de conexión de la radio, los contactos que registras, los mensajes, los dibujos del mapa, los mapas sin conexión y los datos de satélites. Al borrar la app se borra todo. Las grabaciones de audio de diagnóstico que decidas guardar aparecen en la app Archivos y nunca se envían.</p>
+
+<h2>Ubicación</h2>
+<p>QRPack usa la ubicación del teléfono para calcular los pases de satélites, mostrarte en el mapa y, cuando la radio no tiene GPS, como tu posición para las balizas APRS y TAK. Si activas las balizas en segundo plano para operar en movimiento, la ubicación se sigue actualizando con la pantalla bloqueada y iOS muestra el indicador azul. Tu ubicación solo sale del teléfono cuando la envías tú: por radio, a APRS-IS, a un servidor TAK que configures o a un nodo Meshtastic.</p>
+
+<h2>Bluetooth y red local</h2>
+<p>El Bluetooth se usa para hablar con un TNC KISS o un nodo Meshtastic que emparejes. La red local se usa para controlar el transceptor por Wi-Fi e intercambiar posiciones y chat con dispositivos TAK de la misma red. Estas conexiones van directamente entre tus dispositivos.</p>
+
+<h2>Servicios con los que habla la app</h2>
+<p>Son servicios de radioaficionados y de datos públicos de terceros, cada uno con su propia política de privacidad. QRPack solo los contacta cuando usas la función correspondiente.</p>
+<table>
+  <tr><th>Servicio</th><th>Para qué</th><th>Qué se envía</th></tr>
+  <tr><td>APRS-IS (aprs2.net)</td><td>Mapa, mensajes y balizas APRS por internet</td><td>Tu indicativo y, si los envías, tu posición y tus mensajes. En modo solo escucha se envía tu indicativo sin contraseña, así el servidor te deja escuchar pero no transmitir.</td></tr>
+  <tr><td>POTA (api.pota.app)</td><td>Spots de activadores, parques y publicar tu spot</td><td>Las listas se leen de forma anónima. Al publicar un spot: tu indicativo, frecuencia, modo, parque y comentario.</td></tr>
+  <tr><td>Reverse Beacon Network, DX Cluster</td><td>Spots en directo</td><td>Tu indicativo para conectarte.</td></tr>
+  <tr><td>PSK Reporter (MQTT)</td><td>Quién te está oyendo</td><td>Tu indicativo, para suscribirte a sus recepciones.</td></tr>
+  <tr><td>Servidor TAK</td><td>Mapa y chat de equipo</td><td>Tu indicativo, posición y chat, solo al servidor que configures.</td></tr>
+  <tr><td>EchoLink, APRSOTA, CelesTrak, SatNOGS, Country Files</td><td>Listas de nodos, cimas, órbitas y frecuencias de satélites, prefijos</td><td>Nada personal (descargas anónimas).</td></tr>
+  <tr><td>Protomaps, teselas de terreno de AWS</td><td>Mapas sin conexión y perfiles de terreno que descargas</td><td>Nada personal (la zona del mapa que pides).</td></tr>
+  <tr><td>QRZ.com</td><td>Abre la página de una estación en el navegador al tocarla</td><td>El indicativo que consultas.</td></tr>
+</table>
+
+<h2>Menores</h2>
+<p>QRPack es una herramienta para radioaficionados con licencia y no está dirigida a menores.</p>
+
+<h2>Cambios y contacto</h2>
+<p>Si esta política cambia, la nueva versión se publicará en esta página con una fecha nueva. Dudas: <a href="mailto:qrppablo@gmail.com">qrppablo@gmail.com</a>.</p>
+
+</body>
+</html>
